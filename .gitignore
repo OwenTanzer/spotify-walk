@@ -1,0 +1,16 @@
+# OAuth tokens — never commit these
+walk_token.json
+spotify_token.json
+*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Env files
+.env
+*.env
+keys.env
